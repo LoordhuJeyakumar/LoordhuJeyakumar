@@ -1,5 +1,9 @@
 <a href="https://loordhujeyakumar.netlify.app/">
   <picture>
+    <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/banner-phone-night.webp" type="image/webp">
+    <source media="(prefers-reduced-motion: no-preference) and (max-width: 600px)" srcset="assets/banner-phone-day.webp" type="image/webp">
+    <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="assets/banner-night.webp" type="image/webp">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/banner-day.webp" type="image/webp">
     <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/banner-phone-night.png">
     <source media="(max-width: 600px)" srcset="assets/banner-phone-day.png">
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.png">
