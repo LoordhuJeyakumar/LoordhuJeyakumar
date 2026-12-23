@@ -23,7 +23,7 @@ I build software and AI tools that check their own work, so you can trust what t
 
 ## Selected work
 
-Each project carries a claim, and each claim names the place where you can read the proof.
+Each project carries a claim, and each claim names the file where its proof is. Two of the four are public, so you can open them now.
 
 ### 01 · [Noxkeep](https://loordhujeyakumar.netlify.app/work/noxkeep/)
 
@@ -38,7 +38,7 @@ A night watch for small apps. It tests your app every night, and drafts the fix.
 
 Finds what was agreed but not built, and what was built but never agreed.
 
-- <kbd>Test set sealed before scoring</kbd> The test set and its checksums are the first commit in the repository. The scorer refuses to load if a sealed file has changed. Result: 29 of 29 known problems found. Two extra findings were false alarms, and the README says so. The test set is my own, so this is my test and not an outside one.
+- <kbd>Test set sealed before scoring</kbd> The test set and its checksums are the first commit in the repository. The scorer refuses to load if a sealed file has changed. Result: 29 of 29 known problems found. Two extra findings were false alarms, and the README says so. The test set is my own, so this is my test and not an outside one. Where: `bench/sealed.ts` and the README.
 
 The code is private. I will open it for you on a call. [Public project page](https://devpost.com/software/agreeline)
 
@@ -54,13 +54,13 @@ Checks a film file against its delivery rules before it ships.
 
 A watcher for n8n automations, built so it cannot change what it watches.
 
-- <kbd>Read-only by design</kbd> Every request goes through one gate that refuses anything but reading, before a byte leaves. A test tries six other kinds of request. All are refused.
+- <kbd>Read-only by design</kbd> Every request goes through one gate that refuses anything but reading, before a byte leaves. A test tries six other kinds of request. All are refused. Where: `src/opsprey/client.py` and `tests/test_readonly_guard.py`.
 
 The code is private. I will open it for you on a call.
 
 ## Try one yourself
 
-**[Lead Check](https://loordhujeyakumar.netlify.app/delivery-check.html)** compares form and CRM exports locally in the browser. Here is the small example it starts with.
+**Lead Check** compares form and CRM exports locally in the browser. Try the small example below, or [open the interactive demo](https://loordhujeyakumar.netlify.app/delivery-check.html).
 
 <details>
 <summary>Can three submissions and three CRM rows still hide a missing lead?</summary>
@@ -91,7 +91,7 @@ Fixed quote before I start · Built in your own accounts · Recorded walkthrough
 - **InteLearn.** A learning platform where teachers create courses and students enrol and follow their progress. [Open it](https://intelearn.netlify.app/) · [Read the code](https://github.com/LoordhuJeyakumar/InteLearn-LMS-frontend)
 - **PettyCash Manager.** Tracks the petty cash income and expenses of a small business. [Open it](https://imprest-ive-pettycash-manager.netlify.app/) · [Read the code](https://github.com/LoordhuJeyakumar/pettycash-manager-fe)
 
-Education: BCA, Manipal University Jaipur · MERN full-stack programme, GUVI, 2023
+Education: BCA, Manipal University Jaipur · MERN full-stack programme, GUVI, 2023 · 100+ GUVI CodeKata challenges
 
 ## Contact
 
